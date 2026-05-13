@@ -8,10 +8,10 @@ Para correr este proyecto en tu entorno local, sigue estos pasos:
 
 1. Clona este repositorio:
    ```bash
-   git clone []()
+   git clone [https://github.com/fabricsoftmx/concursofabric.git](https://github.com/fabricsoftmx/concursofabric.git)
    
 2. Navega al directorio del proyecto:
-    cd ejemplo
+    cd concursofabric
 
 3. Instala las dependencias necesarias:
     npm install
@@ -32,7 +32,7 @@ Para correr este proyecto en tu entorno local, sigue estos pasos:
 
 Si dispusiera de más tiempo para esta prueba, implementaría las siguientes mejoras:
 
-1. **Separación de responsabilidades:** Extraería la lógica de las tareas a un *Custom Hook* (ej. `useTasks`) y dividiría la interfaz en componentes más pequeños (`TaskForm`, `TaskList`, `TaskItem`).
+1. **Testing (Pruebas Unitarias):** Agregaría pruebas unitarias con herramientas como Vitest y React Testing Library para asegurar que las funciones principales (agregar, eliminar, completar) no presenten fallos a medida que la app crezca.
 2. **Estilos escalables:** Migraría los estilos en línea a **Tailwind CSS** o *CSS Modules* para tener un diseño más robusto, responsivo y mantenible.
 3. **Backend Real:** Reemplazaría LocalStorage por una base de datos real consumida a través de una API REST (ej. Node.js + Express) o un servicio como Firebase.
 4. **Validaciones robustas y UX:** Agregaría notificaciones visuales (Toasts) al realizar acciones (agregar, eliminar) y validaciones más estrictas en el formulario usando librerías como React Hook Form.
